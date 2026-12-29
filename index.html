@@ -3,127 +3,162 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Official engineering portfolio of Tagel Mesfin, mechanical engineer, entrepreneur and technology innovator.">
+  <meta name="description" content="Professional portfolio of Tagel Mesfin, mechanical engineer, entrepreneur and creator of practical technologies.">
   <title>Tagel Mesfin | Mechanical Engineer & Entrepreneur</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--ink:#14212b;--muted:#62717c;--paper:#f5f7f8;--white:#fff;--line:#e3e9ec;--blue:#176b87;--blue2:#0f4f68;--accent:#d7a84b}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none} img{display:block;max-width:100%}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
-    .topbar{height:78px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;z-index:10}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.5px;font-size:20px}.brand span{color:var(--blue)}
-    .links{display:flex;gap:30px;color:#53636e;font-size:14px;font-weight:600}.links a:hover{color:var(--blue)}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:7px;background:var(--blue);color:white;font-weight:700;font-size:14px;transition:.2s;border:1px solid var(--blue)}
-    .nav-cta:hover,.btn:hover{background:var(--blue2);transform:translateY(-1px)}
-    .hero{background:#102b3a;color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid #ffffff18;border-radius:50%;right:-160px;top:-210px;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05}
-    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:65px;min-height:570px;padding:70px 0;position:relative;z-index:1}
-    .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2.5px;color:#b8d0d9;font-weight:700}.hero h1{font:800 clamp(42px,6vw,70px)/1.08 Manrope,sans-serif;letter-spacing:-2.5px;margin:20px 0 16px}.hero h1 span{color:#e0b85f}
-    .role{font-size:19px;color:#d6e2e7;font-weight:600}.intro{max-width:590px;color:#bdcbd1;font-size:16px;margin:22px 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn.light{background:transparent;border-color:#78919d;color:#fff}.btn.light:hover{background:#ffffff14}
-    .portrait-frame{justify-self:end;width:min(390px,100%);height:430px;border:9px solid #ffffff12;border-radius:12px;overflow:hidden;box-shadow:0 25px 60px #0005;background:#dce4e7}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
-    section{padding:88px 0}.section-head{max-width:680px;margin-bottom:38px}.kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:11px}.section-head h2{font:800 clamp(30px,4vw,42px)/1.2 Manrope,sans-serif;letter-spacing:-1.2px;margin:10px 0}.section-head p{color:var(--muted);margin:0}
-    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:start}.about-note{background:#eaf1f4;border-left:4px solid var(--blue);padding:25px;border-radius:0 8px 8px 0;color:#42545e}.about-copy h3{font:700 22px Manrope;margin:0 0 12px}.about-copy p{color:var(--muted);margin:0 0 15px}
-    .projects{background:#fff}.project-card{display:grid;grid-template-columns:1.05fr .95fr;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 35px #152b3810}
-    .project-image{min-height:390px;background:#d9e1e4}.project-image img{width:100%;height:100%;object-fit:cover}.project-content{padding:42px;align-self:center}.tag{display:inline-block;background:#e9f2f5;color:var(--blue2);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:7px 10px;border-radius:4px}
-    .project-content h3{font:800 28px/1.2 Manrope;letter-spacing:-.7px;margin:18px 0 12px}.project-content p{color:var(--muted);margin:0 0 20px}.features{padding:0;margin:0;list-style:none;display:grid;gap:9px}.features li{color:#43545e;font-size:14px}.features li:before{content:"✓";color:var(--blue);font-weight:800;margin-right:10px}
-    .approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.approach{padding:24px;border:1px solid var(--line);border-radius:9px;background:#fff}.approach strong{font:700 17px Manrope;display:block;margin-bottom:8px}.approach p{font-size:14px;color:var(--muted);margin:0}
-    .contact{background:#102b3a;color:#fff}.contact .section-head p{color:#c0cdd3}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}.contact-panel{border:1px solid #ffffff26;border-radius:10px;padding:28px}.contact-panel p{color:#c0cdd3;margin-top:0}.contact-item{padding:13px 0;border-bottom:1px solid #ffffff20}.contact-item:last-child{border:0}.contact-item small{display:block;color:#9eb3bd;text-transform:uppercase;letter-spacing:1px;font-size:10px;font-weight:700}.contact-item strong{font-size:16px}.contact-note{color:#c0cdd3}
-    footer{background:#0b202b;color:#9eb0b9;padding:22px 0;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:800px){.links{display:none}.hero-grid{grid-template-columns:1fr;gap:35px;padding:55px 0}.portrait-frame{justify-self:start;width:min(340px,100%);height:370px}.about-grid,.project-card,.contact-grid{grid-template-columns:1fr}.project-image{min-height:270px}.project-content{padding:28px}.approach-grid{grid-template-columns:1fr}.topbar{height:68px}section{padding:65px 0}}
+    :root {
+      --navy: #101c2c;
+      --blue: #1d3557;
+      --gold: #c49a55;
+      --paper: #f3f5f7;
+      --ink: #172334;
+      --muted: #aeb9c6;
+      --white: #ffffff;
+      --line: rgba(255,255,255,.12);
+      --shadow: 0 18px 55px rgba(0,0,0,.22);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, "Segoe UI", Arial, sans-serif; background: var(--navy); color: var(--paper); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, 90%); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(16,28,44,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    nav { min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 22px; }
+    .brand { font-weight: 800; letter-spacing: .04em; font-size: 1.05rem; }
+    .brand span { color: var(--gold); }
+    .links { display: flex; gap: 25px; color: #d4dce5; font-size: .92rem; }
+    .links a:hover { color: var(--gold); }
+    .hero { padding: 88px 0 82px; background: radial-gradient(circle at 78% 25%, #294361 0, transparent 35%), linear-gradient(135deg, #101c2c, #142943); }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 55px; align-items: center; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .18em; font-size: .76rem; font-weight: 800; }
+    h1 { font-size: clamp(2.7rem, 6vw, 5rem); line-height: 1.04; margin: 16px 0 18px; letter-spacing: -.045em; }
+    h1 span { color: var(--gold); }
+    .lead { max-width: 620px; color: #c6d0dc; font-size: 1.1rem; }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+    .btn { padding: 12px 20px; border-radius: 5px; font-weight: 750; display: inline-block; }
+    .primary { background: var(--gold); color: #101c2c; }
+    .outline { border: 1px solid #8493a5; color: white; }
+    .portrait-frame { padding: 10px; border: 1px solid rgba(196,154,85,.6); border-radius: 12px; background: rgba(255,255,255,.04); box-shadow: var(--shadow); }
+    .portrait { display: block; width: 100%; height: 430px; object-fit: cover; object-position: center 28%; border-radius: 7px; }
+    section { padding: 82px 0; }
+    .section-light { background: var(--paper); color: var(--ink); }
+    .section-blue { background: #172a42; }
+    .section-head { max-width: 700px; margin-bottom: 34px; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 10px 0 14px; letter-spacing: -.03em; }
+    .section-light .eyebrow { color: #9b7335; }
+    .muted { color: #bdc8d4; }
+    .section-light .muted { color: #536174; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+    .quote { border-left: 3px solid var(--gold); padding: 18px 22px; background: #e8edf2; border-radius: 0 8px 8px 0; color: #344256; }
+    .project-card { display: grid; grid-template-columns: 1.05fr .95fr; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #203751; box-shadow: var(--shadow); }
+    .project-card img { width: 100%; height: 100%; min-height: 370px; object-fit: cover; }
+    .project-copy { padding: 36px; align-self: center; }
+    .project-copy h3 { font-size: 1.6rem; margin-bottom: 12px; }
+    .tag { display: inline-block; margin-top: 20px; padding: 6px 11px; border: 1px solid rgba(196,154,85,.55); border-radius: 30px; color: #e5c58f; font-size: .8rem; }
+    .expertise { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .expertise article { padding: 25px; border: 1px solid #dbe1e8; border-radius: 9px; background: white; }
+    .expertise h3 { color: var(--blue); margin-bottom: 9px; }
+    .contact-panel { display: flex; justify-content: space-between; align-items: center; gap: 30px; padding: 34px; border: 1px solid var(--line); border-radius: 12px; background: #1b3049; }
+    footer { padding: 26px 0; border-top: 1px solid var(--line); color: #aeb9c6; font-size: .88rem; }
+    @media (max-width: 760px) {
+      .links { gap: 12px; font-size: .78rem; flex-wrap: wrap; justify-content: flex-end; }
+      nav { padding: 14px 0; }
+      .hero { padding: 60px 0; }
+      .hero-grid, .about-grid, .project-card { grid-template-columns: 1fr; }
+      .portrait { height: 360px; }
+      section { padding: 62px 0; }
+      .project-card img { min-height: 260px; max-height: 340px; }
+      .expertise { grid-template-columns: 1fr; }
+      .contact-panel { align-items: flex-start; flex-direction: column; }
+    }
   </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="wrap nav">
+<header>
+  <nav class="wrap">
     <a class="brand" href="#home">TAGEL <span>MESFIN</span></a>
-    <nav class="links" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#approach">Expertise</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-cta" href="#contact">Get in touch</a>
-  </div>
+    <div class="links">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
 </header>
 
 <main>
   <section class="hero" id="home">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow">Engineering • Entrepreneurship • Innovation</div>
+        <div class="eyebrow">Engineering · Innovation · Enterprise</div>
         <h1>Tagel <span>Mesfin</span></h1>
-        <div class="role">Mechanical Engineer &amp; Entrepreneur</div>
-        <p class="intro">A practical-minded engineer focused on designing and building useful mechanical solutions. Explore selected work, including a locally fabricated, hand-guided agricultural machine.</p>
-        <div class="hero-actions">
-          <a class="btn" href="#projects">Explore projects</a>
-          <a class="btn light" href="#contact">Contact</a>
+        <p class="lead">Mechanical Engineer &amp; Entrepreneur — developing practical technologies and locally built solutions inspired by real-world needs.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn outline" href="#contact">Get in Touch</a>
         </div>
       </div>
       <div class="portrait-frame">
-        <img src="assets/tagel-mesfin.jpg" alt="Portrait of Tagel Mesfin">
+        <img class="portrait" src="assets/tagel-mesfin.jpg" alt="Portrait of Tagel Mesfin">
       </div>
     </div>
   </section>
 
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">About</div><h2>Engineering ideas into practical solutions.</h2><p>A profile built around hands-on engineering, independent design, and an interest in developing useful technologies.</p></div>
-      <div class="about-grid">
-        <div class="about-note">“Good engineering turns an idea into something practical, useful, and built to solve a real problem.”</div>
-        <div class="about-copy">
-          <h3>Meet Tagel Mesfin</h3>
-          <p>Tagel Mesfin is a mechanical engineer and entrepreneur with an interest in creating and developing innovative technologies. His work brings together mechanical design, practical fabrication, and problem-solving.</p>
-          <p>This portfolio presents his machines and projects individually, with photographs and descriptions that explain their purpose and design.</p>
-        </div>
+  <section class="section-light" id="about">
+    <div class="wrap about-grid">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2>Practical engineering with an entrepreneurial mindset.</h2>
+      </div>
+      <div>
+        <p class="muted">Tagel Mesfin is a mechanical engineer and entrepreneur with an interest in creating and developing useful technologies. His work brings together mechanical thinking, hands-on fabrication and a focus on solutions that respond to practical challenges.</p>
+        <div class="quote" style="margin-top:24px">“Turning ideas into practical machines and useful solutions.”</div>
       </div>
     </div>
   </section>
 
-  <section class="projects" id="projects">
+  <section class="section-blue" id="projects">
     <div class="wrap">
-      <div class="section-head"><div class="kicker">Selected work</div><h2>Projects &amp; Machines</h2><p>Each project has its own story: the idea, the machine, and the practical purpose behind it.</p></div>
+      <div class="section-head">
+        <div class="eyebrow">Selected project</div>
+        <h2>Designed to support agricultural work.</h2>
+        <p class="muted">A custom-built machine developed through practical, hands-on fabrication.</p>
+      </div>
       <article class="project-card">
-        <div class="project-image"><img src="assets/agricultural-power-tiller.jpg" alt="Locally fabricated hand-guided agricultural power tiller"></div>
-        <div class="project-content">
-          <span class="tag">Agricultural machinery</span>
-          <h3>Hand-Guided Agricultural Power Tiller</h3>
-          <p>A locally designed and fabricated, compact agricultural machine intended to assist with preparing and cultivating farmland. It is powered by a small gasoline engine and guided manually by an operator, rather than being driven like a conventional large tractor.</p>
-          <ul class="features">
-            <li>Compact, engine-powered design</li>
-            <li>Hand-guided operation</li>
-            <li>Mechanical power transmission</li>
-            <li>Designed for agricultural land preparation</li>
-            <li>Locally fabricated machine structure</li>
-          </ul>
+        <img src="assets/agricultural-power-tiller.jpg" alt="Custom-built hand-guided agricultural power tiller">
+        <div class="project-copy">
+          <div class="eyebrow">Agricultural machinery</div>
+          <h3>Custom-Built Hand-Guided Agricultural Power Tiller</h3>
+          <p class="muted">A compact, locally fabricated, engine-powered agricultural machine, manually guided by its operator and designed to assist with land preparation and cultivation. Its construction reflects a practical approach to adapting mechanical components for farming needs.</p>
+          <span class="tag">Mechanical design &amp; fabrication</span>
         </div>
       </article>
     </div>
   </section>
 
-  <section id="approach">
+  <section class="section-light" id="expertise">
     <div class="wrap">
-      <div class="section-head"><div class="kicker">Professional focus</div><h2>A practical approach to innovation.</h2><p>Core themes reflected in the work presented on this portfolio.</p></div>
-      <div class="approach-grid">
-        <div class="approach"><strong>Mechanical engineering</strong><p>Applying mechanical principles to design, assemble, and improve useful equipment.</p></div>
-        <div class="approach"><strong>Practical fabrication</strong><p>Turning concepts into physical machines through hands-on building and problem-solving.</p></div>
-        <div class="approach"><strong>Entrepreneurial thinking</strong><p>Exploring technologies and practical solutions that can respond to real-world needs.</p></div>
+      <div class="section-head">
+        <div class="eyebrow">Professional focus</div>
+        <h2>Areas of interest and practice</h2>
+      </div>
+      <div class="expertise">
+        <article><h3>Mechanical Engineering</h3><p class="muted">Applying mechanical principles to practical equipment and machine development.</p></article>
+        <article><h3>Fabrication &amp; Prototyping</h3><p class="muted">Building and refining physical solutions through hands-on work.</p></article>
+        <article><h3>Entrepreneurship</h3><p class="muted">Exploring useful technologies and opportunities to turn ideas into working solutions.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Contact</div><h2>Let’s discuss an idea or project.</h2><p>For professional inquiries, collaboration, or questions about the projects, get in touch.</p></div>
-      <div class="contact-grid">
-        <div class="contact-note">Contact details will be added here once confirmed. This section is ready for a phone number, email address, WhatsApp link, and relevant social or professional profiles.</div>
-        <div class="contact-panel">
-          <p><strong>Tagel Mesfin</strong><br>Mechanical Engineer &amp; Entrepreneur</p>
-          <div class="contact-item"><small>Phone</small><strong>To be added</strong></div>
-          <div class="contact-item"><small>Email</small><strong>To be added</strong></div>
-          <div class="contact-item"><small>Location</small><strong>To be confirmed</strong></div>
-        </div>
+  <section id="contact">
+    <div class="wrap contact-panel">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Let's discuss ideas and opportunities.</h2>
+        <p class="muted">For professional enquiries, collaborations or project discussions.</p>
       </div>
+      <a class="btn primary" href="mailto:">Email contact details to be added</a>
     </div>
   </section>
 </main>
-<footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Tagel Mesfin. All rights reserved.</span><span>Mechanical Engineering • Innovation • Entrepreneurship</span></div></footer>
+<footer><div class="wrap">© <span id="year"></span> Tagel Mesfin. Mechanical Engineer &amp; Entrepreneur.</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
