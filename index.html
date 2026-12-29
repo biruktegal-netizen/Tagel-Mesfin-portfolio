@@ -1,164 +1,240 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Professional portfolio of Tagel Mesfin, mechanical engineer, entrepreneur and creator of practical technologies.">
+
+  <meta name="theme-color" content="#101c2c">
+
   <title>Tagel Mesfin | Mechanical Engineer & Entrepreneur</title>
-  <style>
-    :root {
-      --navy: #101c2c;
-      --blue: #1d3557;
-      --gold: #c49a55;
-      --paper: #f3f5f7;
-      --ink: #172334;
-      --muted: #aeb9c6;
-      --white: #ffffff;
-      --line: rgba(255,255,255,.12);
-      --shadow: 0 18px 55px rgba(0,0,0,.22);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: Inter, "Segoe UI", Arial, sans-serif; background: var(--navy); color: var(--paper); line-height: 1.65; }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1120px, 90%); margin: auto; }
-    header { position: sticky; top: 0; z-index: 10; background: rgba(16,28,44,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-    nav { min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 22px; }
-    .brand { font-weight: 800; letter-spacing: .04em; font-size: 1.05rem; }
-    .brand span { color: var(--gold); }
-    .links { display: flex; gap: 25px; color: #d4dce5; font-size: .92rem; }
-    .links a:hover { color: var(--gold); }
-    .hero { padding: 88px 0 82px; background: radial-gradient(circle at 78% 25%, #294361 0, transparent 35%), linear-gradient(135deg, #101c2c, #142943); }
-    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 55px; align-items: center; }
-    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .18em; font-size: .76rem; font-weight: 800; }
-    h1 { font-size: clamp(2.7rem, 6vw, 5rem); line-height: 1.04; margin: 16px 0 18px; letter-spacing: -.045em; }
-    h1 span { color: var(--gold); }
-    .lead { max-width: 620px; color: #c6d0dc; font-size: 1.1rem; }
-    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
-    .btn { padding: 12px 20px; border-radius: 5px; font-weight: 750; display: inline-block; }
-    .primary { background: var(--gold); color: #101c2c; }
-    .outline { border: 1px solid #8493a5; color: white; }
-    .portrait-frame { padding: 10px; border: 1px solid rgba(196,154,85,.6); border-radius: 12px; background: rgba(255,255,255,.04); box-shadow: var(--shadow); }
-    .portrait { display: block; width: 100%; height: 430px; object-fit: cover; object-position: center 28%; border-radius: 7px; }
-    section { padding: 82px 0; }
-    .section-light { background: var(--paper); color: var(--ink); }
-    .section-blue { background: #172a42; }
-    .section-head { max-width: 700px; margin-bottom: 34px; }
-    h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 10px 0 14px; letter-spacing: -.03em; }
-    .section-light .eyebrow { color: #9b7335; }
-    .muted { color: #bdc8d4; }
-    .section-light .muted { color: #536174; }
-    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
-    .quote { border-left: 3px solid var(--gold); padding: 18px 22px; background: #e8edf2; border-radius: 0 8px 8px 0; color: #344256; }
-    .project-card { display: grid; grid-template-columns: 1.05fr .95fr; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #203751; box-shadow: var(--shadow); }
-    .project-card img { width: 100%; height: 100%; min-height: 370px; object-fit: cover; }
-    .project-copy { padding: 36px; align-self: center; }
-    .project-copy h3 { font-size: 1.6rem; margin-bottom: 12px; }
-    .tag { display: inline-block; margin-top: 20px; padding: 6px 11px; border: 1px solid rgba(196,154,85,.55); border-radius: 30px; color: #e5c58f; font-size: .8rem; }
-    .expertise { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
-    .expertise article { padding: 25px; border: 1px solid #dbe1e8; border-radius: 9px; background: white; }
-    .expertise h3 { color: var(--blue); margin-bottom: 9px; }
-    .contact-panel { display: flex; justify-content: space-between; align-items: center; gap: 30px; padding: 34px; border: 1px solid var(--line); border-radius: 12px; background: #1b3049; }
-    footer { padding: 26px 0; border-top: 1px solid var(--line); color: #aeb9c6; font-size: .88rem; }
-    @media (max-width: 760px) {
-      .links { gap: 12px; font-size: .78rem; flex-wrap: wrap; justify-content: flex-end; }
-      nav { padding: 14px 0; }
-      .hero { padding: 60px 0; }
-      .hero-grid, .about-grid, .project-card { grid-template-columns: 1fr; }
-      .portrait { height: 360px; }
-      section { padding: 62px 0; }
-      .project-card img { min-height: 260px; max-height: 340px; }
-      .expertise { grid-template-columns: 1fr; }
-      .contact-panel { align-items: flex-start; flex-direction: column; }
-    }
-  </style>
+
+  <!-- Connect external CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
 <header>
   <nav class="wrap">
-    <a class="brand" href="#home">TAGEL <span>MESFIN</span></a>
+    <a class="brand" href="#home">
+      TAGEL <span>MESFIN</span>
+    </a>
+
     <div class="links">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#contact">Contact</a>
     </div>
   </nav>
 </header>
 
 <main>
+
+  <!-- HERO SECTION -->
   <section class="hero" id="home">
     <div class="wrap hero-grid">
+
       <div>
-        <div class="eyebrow">Engineering · Innovation · Enterprise</div>
-        <h1>Tagel <span>Mesfin</span></h1>
-        <p class="lead">Mechanical Engineer &amp; Entrepreneur — developing practical technologies and locally built solutions inspired by real-world needs.</p>
+        <div class="eyebrow">
+          Engineering · Innovation · Enterprise
+        </div>
+
+        <h1>
+          Tagel <span>Mesfin</span>
+        </h1>
+
+        <p class="lead">
+          Mechanical Engineer &amp; Entrepreneur — developing
+          practical technologies and locally built solutions
+          inspired by real-world needs.
+        </p>
+
         <div class="actions">
-          <a class="btn primary" href="#projects">Explore Projects</a>
-          <a class="btn outline" href="#contact">Get in Touch</a>
+          <a class="btn primary" href="#projects">
+            Explore Projects
+          </a>
+
+          <a class="btn outline" href="#contact">
+            Get in Touch
+          </a>
         </div>
       </div>
+
       <div class="portrait-frame">
-        <img class="portrait" src="assets/tagel-mesfin.jpg" alt="Portrait of Tagel Mesfin">
+        <img
+          class="portrait"
+          src="assets/tagel-mesfin.jpg"
+          alt="Portrait of Tagel Mesfin"
+        >
       </div>
+
     </div>
   </section>
 
+  <!-- ABOUT SECTION -->
   <section class="section-light" id="about">
     <div class="wrap about-grid">
+
       <div class="section-head">
         <div class="eyebrow">About</div>
-        <h2>Practical engineering with an entrepreneurial mindset.</h2>
+
+        <h2>
+          Practical engineering with an entrepreneurial mindset.
+        </h2>
       </div>
+
       <div>
-        <p class="muted">Tagel Mesfin is a mechanical engineer and entrepreneur with an interest in creating and developing useful technologies. His work brings together mechanical thinking, hands-on fabrication and a focus on solutions that respond to practical challenges.</p>
-        <div class="quote" style="margin-top:24px">“Turning ideas into practical machines and useful solutions.”</div>
+        <p class="muted">
+          Tagel Mesfin is a mechanical engineer and entrepreneur
+          with an interest in creating and developing useful
+          technologies. His work brings together mechanical
+          thinking, hands-on fabrication and a focus on solutions
+          that respond to practical challenges.
+        </p>
+
+        <div class="quote" style="margin-top:24px">
+          “Turning ideas into practical machines and useful solutions.”
+        </div>
       </div>
+
     </div>
   </section>
 
+  <!-- PROJECTS SECTION -->
   <section class="section-blue" id="projects">
     <div class="wrap">
+
       <div class="section-head">
-        <div class="eyebrow">Selected project</div>
-        <h2>Designed to support agricultural work.</h2>
-        <p class="muted">A custom-built machine developed through practical, hands-on fabrication.</p>
+        <div class="eyebrow">Selected Project</div>
+
+        <h2>
+          Designed to support agricultural work.
+        </h2>
+
+        <p class="muted">
+          A custom-built machine developed through practical,
+          hands-on fabrication.
+        </p>
       </div>
+
       <article class="project-card">
-        <img src="assets/agricultural-power-tiller.jpg" alt="Custom-built hand-guided agricultural power tiller">
+
+        <img
+          src="assets/agricultural-power-tiller.jpg"
+          alt="Custom-built hand-guided agricultural power tiller"
+        >
+
         <div class="project-copy">
-          <div class="eyebrow">Agricultural machinery</div>
-          <h3>Custom-Built Hand-Guided Agricultural Power Tiller</h3>
-          <p class="muted">A compact, locally fabricated, engine-powered agricultural machine, manually guided by its operator and designed to assist with land preparation and cultivation. Its construction reflects a practical approach to adapting mechanical components for farming needs.</p>
-          <span class="tag">Mechanical design &amp; fabrication</span>
+
+          <div class="eyebrow">
+            Agricultural Machinery
+          </div>
+
+          <h3>
+            Custom-Built Hand-Guided Agricultural Power Tiller
+          </h3>
+
+          <p class="muted">
+            A compact, locally fabricated, engine-powered
+            agricultural machine, manually guided by its operator
+            and designed to assist with land preparation and
+            cultivation. Its construction reflects a practical
+            approach to adapting mechanical components for
+            farming needs.
+          </p>
+
+          <span class="tag">
+            Mechanical Design &amp; Fabrication
+          </span>
+
         </div>
       </article>
+
     </div>
   </section>
 
+  <!-- EXPERTISE SECTION -->
   <section class="section-light" id="expertise">
     <div class="wrap">
+
       <div class="section-head">
-        <div class="eyebrow">Professional focus</div>
-        <h2>Areas of interest and practice</h2>
+        <div class="eyebrow">Professional Focus</div>
+
+        <h2>Areas of Interest and Practice</h2>
       </div>
+
       <div class="expertise">
-        <article><h3>Mechanical Engineering</h3><p class="muted">Applying mechanical principles to practical equipment and machine development.</p></article>
-        <article><h3>Fabrication &amp; Prototyping</h3><p class="muted">Building and refining physical solutions through hands-on work.</p></article>
-        <article><h3>Entrepreneurship</h3><p class="muted">Exploring useful technologies and opportunities to turn ideas into working solutions.</p></article>
+
+        <article>
+          <h3>Mechanical Engineering</h3>
+          <p class="muted">
+            Applying mechanical principles to practical
+            equipment and machine development.
+          </p>
+        </article>
+
+        <article>
+          <h3>Fabrication &amp; Prototyping</h3>
+          <p class="muted">
+            Building and refining physical solutions
+            through hands-on work.
+          </p>
+        </article>
+
+        <article>
+          <h3>Entrepreneurship</h3>
+          <p class="muted">
+            Exploring useful technologies and opportunities
+            to turn ideas into working solutions.
+          </p>
+        </article>
+
       </div>
     </div>
   </section>
 
+  <!-- CONTACT SECTION -->
   <section id="contact">
     <div class="wrap contact-panel">
+
       <div>
         <div class="eyebrow">Contact</div>
-        <h2>Let's discuss ideas and opportunities.</h2>
-        <p class="muted">For professional enquiries, collaborations or project discussions.</p>
+
+        <h2>
+          Let's discuss ideas and opportunities.
+        </h2>
+
+        <p class="muted">
+          For professional enquiries, collaborations
+          or project discussions.
+        </p>
       </div>
-      <a class="btn primary" href="mailto:">Email contact details to be added</a>
+
+      <a class="btn primary" href="#contact">
+        Contact Details Coming Soon
+      </a>
+
     </div>
   </section>
+
 </main>
-<footer><div class="wrap">© <span id="year"></span> Tagel Mesfin. Mechanical Engineer &amp; Entrepreneur.</div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    © <span id="year"></span> Tagel Mesfin.
+    Mechanical Engineer &amp; Entrepreneur.
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
 </body>
 </html>
